@@ -1,0 +1,5 @@
+export const DEFAULTS = {
+  PORT: 8888,
+  LIMIT_PAGINATION: 10,
+  LIMIT_OFFSET: 0,
+};

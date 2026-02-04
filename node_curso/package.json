@@ -1,0 +1,7 @@
+{
+  "name": "node_curso",
+  "type": "module",
+  "dependencies": {
+    "ms": "2.1.3"
+  }
+}
